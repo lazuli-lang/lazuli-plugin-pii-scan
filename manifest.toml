@@ -1,0 +1,10 @@
+name = "@plugin/pii-scan"
+implements = ["observability.Redactor"]
+status = "in-development"
+
+[audit]
+findings_closed = [
+  "lazuli-cyber-stride-2026-05-20:T9.I1",
+  "lazuli-cyber-stride-2026-05-20:T9.I2",
+  "lazuli-cyber-stride-2026-05-20:T3.I*",
+]

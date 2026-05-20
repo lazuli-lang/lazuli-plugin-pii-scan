@@ -1,0 +1,4 @@
+registry
+  bindings
+    pii_scan: PIIScan
+      adapter @plugin/pii-scan
