@@ -2,7 +2,7 @@ module github.com/lazuli-lang/lazuli-plugin-pii-scan
 
 go 1.26.0
 
-require lazuli.dev/runtime v0.0.0
+require lazuli.dev/runtime v0.1.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.41.7 // indirect
@@ -75,4 +75,3 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-replace lazuli.dev/runtime => ../../../../tmp/laz-w2-pii-scan/runtime/go
